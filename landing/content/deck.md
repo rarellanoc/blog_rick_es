@@ -36,7 +36,7 @@ Audios cortos. Los escuchas. Sin grupo. Sin extras.
 
 ## La herramienta
 
-https://www.youtube.com/playlist?list=PLAEJx8HtgqyY
+[https://www.youtube.com/playlist?list=PLAEJx8HtgqyY](https://www.youtube.com/playlist?list=PLAEJx8HtgqyY)
 
 Inicias cuando quieras, lo escuchas y lo dejas.  
 
